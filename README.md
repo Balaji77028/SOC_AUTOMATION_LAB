@@ -1,0 +1,2 @@
+# SOC_AUTOMATION_LAB
+Automated SOC lab
