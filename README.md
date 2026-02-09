@@ -24,7 +24,7 @@ This capstone project demonstrates the integration of SIEM (Security Information
 3. Install Shuffle and TheHive for SOAR integration.
 4. Configure API keys for VirusTotal.
 5. Set up internal network for VMs (e.g., IP range 192.168.20.0/24).
-6. Run automation scripts to link tools (add your code here).
+6. Run automation scripts to link tools.
 
 ## Key Features and Implementation
 - **SIEM-SOAR Integration**: Engineered workflow where Wazuh detects alerts, Shuffle orchestrates automation, and TheHive creates cases – achieving 100% alert-to-case automation.
